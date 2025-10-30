@@ -1,0 +1,358 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kanini\\C#\\APIASSESSMENT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\controllers\\controllerforall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\controllers\\controllerforall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Kanini\\C#\\APIASSESSMENT\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\model\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\model\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\model\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\model\\show.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\movirrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\movirrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\iticketbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\iticketbooking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\model\\assessmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\model\\assessmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\apiassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\apiassessment.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\model\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\model\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\model\\bookingshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\model\\bookingshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\model\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\model\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\migrations\\20251008054359_mig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\migrations\\20251008054359_mig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\migrations\\20251030072714_userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\migrations\\20251030072714_userdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|d:\\kanini\\c#\\apiassessment\\apiassessment\\migrations\\20251030071205_usertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94C879EE-C2F0-4004-971C-24399DDD85AB}|APIASSESSMENT\\APIASSESSMENT.csproj|solutionrelative:apiassessment\\migrations\\20251030071205_usertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAIwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T13:41:14.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:32:45.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20251030072714_userdbcontext.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Migrations\\20251030072714_userdbcontext.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Migrations\\20251030072714_userdbcontext.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Migrations\\20251030072714_userdbcontext.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Migrations\\20251030072714_userdbcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:27:14.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:19:33.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ControllerForAll.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Controllers\\ControllerForAll.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Controllers\\ControllerForAll.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Controllers\\ControllerForAll.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Controllers\\ControllerForAll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:11:51.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251030071205_usertable.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Migrations\\20251030071205_usertable.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Migrations\\20251030071205_usertable.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Migrations\\20251030071205_usertable.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Migrations\\20251030071205_usertable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:12:06.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\User.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Model\\User.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\User.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:10:06.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MovirRepo.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\MovirRepo.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\MovirRepo.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\MovirRepo.cs",
+              "RelativeToolTip": "APIASSESSMENT\\MovirRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:53:26.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Show.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Show.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Model\\Show.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Show.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Model\\Show.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:39:35.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251008054359_Mig.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Migrations\\20251008054359_Mig.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Migrations\\20251008054359_Mig.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Migrations\\20251008054359_Mig.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Migrations\\20251008054359_Mig.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAuwJMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:43:59.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "APIASSESSMENT.csproj",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\APIASSESSMENT.csproj",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\APIASSESSMENT.csproj",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\APIASSESSMENT.csproj",
+              "RelativeToolTip": "APIASSESSMENT\\APIASSESSMENT.csproj",
+              "ViewState": "AgIAABcAAADAd9NWh2AtwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T05:19:03.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Booking.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Model\\Booking.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Booking.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Model\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:45:35.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookingShow.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\BookingShow.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Model\\BookingShow.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\BookingShow.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Model\\BookingShow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:01:52.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Movie.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Model\\Movie.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Movie.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Model\\Movie.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:34:24.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITicketBooking.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\ITicketBooking.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\ITicketBooking.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\ITicketBooking.cs",
+              "RelativeToolTip": "APIASSESSMENT\\ITicketBooking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:49:07.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Program.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Program.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Program.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:40:55.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Service.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Service.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Service.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:07:01.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssessmentDBContext.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\AssessmentDBContext.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Model\\AssessmentDBContext.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\AssessmentDBContext.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Model\\AssessmentDBContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T05:19:26.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\appsettings.json",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\appsettings.json",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\appsettings.json",
+              "RelativeToolTip": "APIASSESSMENT\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T05:42:13.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Screen.cs",
+              "DocumentMoniker": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Screen.cs",
+              "RelativeDocumentMoniker": "APIASSESSMENT\\Model\\Screen.cs",
+              "ToolTip": "D:\\Kanini\\C#\\APIASSESSMENT\\APIASSESSMENT\\Model\\Screen.cs",
+              "RelativeToolTip": "APIASSESSMENT\\Model\\Screen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:38:23.704Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
